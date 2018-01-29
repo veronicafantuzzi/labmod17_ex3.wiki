@@ -27,16 +27,16 @@ https://github.com/veronicafantuzzi/labmod17_ex3/blob/master/img/tutorial/L_3.PN
 ## Modellazione parte esterna
 Seleziono i lati dell’esagono esterno, uso poi il comando _move_ contemporaneamente a _shift_ per creare la parte esterna del lavabo, e allo stesso modo portiamo giù i lati.
 Uniamo con _Cap_ la parte sotto del lavabo.
-https://github.com/veronicafantuzzi/labmod17_ex3/blob/master/img/tutorial/L_4.PNG
+![](https://github.com/veronicafantuzzi/labmod17_ex3/blob/master/img/tutorial/L_4.PNG)
 
 ## Tappo
 Con vista frontale vado a selezionare i vertici del tappo e li sposto verso l’alto lungo l’_asse z_ per dargli volume.
-https://github.com/veronicafantuzzi/labmod17_ex3/blob/master/img/tutorial/L_5.PNG
+![](https://github.com/veronicafantuzzi/labmod17_ex3/blob/master/img/tutorial/L_5.PNG)
 
 Guadando il risultato ottenuto ho poi spostato alcuni vertici con scale e aggiungo uno _swift loop_ per definire meglio la parte intera del lavabo e il tappo
-https://github.com/veronicafantuzzi/labmod17_ex3/blob/master/img/tutorial/L_6.PNG
-https://github.com/veronicafantuzzi/labmod17_ex3/blob/master/img/tutorial/L_7.PNG
-https://github.com/veronicafantuzzi/labmod17_ex3/blob/master/img/tutorial/L_8.PNG
+![](https://github.com/veronicafantuzzi/labmod17_ex3/blob/master/img/tutorial/L_6.PNG)
+![](https://github.com/veronicafantuzzi/labmod17_ex3/blob/master/img/tutorial/L_7.PNG)
+![](https://github.com/veronicafantuzzi/labmod17_ex3/blob/master/img/tutorial/L_8.PNG)
 
 
 
