@@ -22,7 +22,7 @@ Modifico in seguito il loro posizionamento mettendo i due più interni e i due p
 >>Inizio modellazione
 Ora si trova tutto all’altezza del tappo corrispondente al buco del lavabo, inizio quindi la modellazione della forma del lavabo posizionandomi sulla _vista frontale (F)_.
 Procedo selezionando volta per volta tutti i lati dell’esagono da quelli più esterni a quelli più interni e li muovo con _move_ sull’_asse z_.
-https://github.com/veronicafantuzzi/labmod17_ex3/blob/master/img/tutorial/L_3.PNG
+![](https://github.com/veronicafantuzzi/labmod17_ex3/blob/master/img/tutorial/L_3.PNG)
 
 ## Modellazione parte esterna
 Seleziono i lati dell’esagono esterno, uso poi il comando _move_ contemporaneamente a _shift_ per creare la parte esterna del lavabo, e allo stesso modo portiamo giù i lati.
